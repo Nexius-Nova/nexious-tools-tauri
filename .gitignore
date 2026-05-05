@@ -1,0 +1,17 @@
+node_modules
+
+out/
+.trae/
+dist/
+dist-server/
+.packaging/
+
+debug.log
+data/*.db
+release/
+server/uploads/*
+*.zip
+
+src-tauri/target/
+src-tauri/WixTools/
+src-tauri/Cargo.lock
